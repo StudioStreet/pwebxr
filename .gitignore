@@ -1,0 +1,58 @@
+# ====== BASURA DE VISUAL STUDIO (.vs, .v17, etc.) ======
+.vs/
+*.vsidx
+*.sqlite
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+*.db
+
+# ====== ARCHIVOS AUTOMÁTICOS Y TEMPORALES ======
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.log
+
+# ====== ARCHIVOS DE VSCODE ======
+.vscode/
+.history/
+
+# ====== ARCHIVOS DEL SISTEMA ======
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ====== ARCHIVOS DE PAQUETES ======
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ====== MAPEOS DE TIPOGRAFÍAS GENERADAS ======
+*_Regular.json
+*_Bold.json
+*-Regular.json
+*-Bold.json
+
+# ====== CARPETAS Y ARCHIVOS QUE VI EN TU PROYECTO Y NO SE DEBEN SUBIR ======
+navidad/.vs/
+navidad/.vscode/
+navidad/*.wsuo
+navidad/**/*.wsuo
+navidad/**/*.vsidx
+navidad/**/*.sqlite
+navidad/**/DocumentLayout*.json
+
+# ====== ARCHIVOS ZIP, RAR, ETC. ======
+*.zip
+*.rar
+*.7z
+
+# ====== ARCHIVOS BINARIOS PESADOS QUE NO NECESITAS EN GITHUB ======
+*.exe
+*.dll
+*.msi
